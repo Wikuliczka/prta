@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodDush</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <header class="py-3 sticky top-0 bg-white border-b border-gray-100 sticky top-0 z-50 shadow-sm">
+        <div class="flex items-center justify-between px-6 mx-auto max-w-7xl">
+
+            <a href="#" class="text-xl font-black text-orange-500">
+                🍔 FoodDash
+            </a>
+
+            <div class="p-1 flex gap-1 items-center bg-gray-100 rounded-full flex-1 max-w-sm">
+                <span class="pl-3 text-sm">🔍</span>
+
+                <input type="text" placeholder="Знайти страву або ресторан ..."
+                    class="bg-transparent flex-1 px-3 py-3 text-sm outline-none placeholder-gray-400" />
+            </div>
+
+            <div class="flex items-center gap-4">
+                <button
+                    class="hidden md:block text-sm font-medium text-gray-600 hover:text-orange-500 transition-colors">
+                    📍 Київ
+                </button>
+
+                <button
+                    class="bg-orange-500 text-white text-sm px-4 py-2 font-bold rounded-full hover:bg-orange-600 transition-colors duration-300 relative">
+                    🛒 Кошик
+                    <span
+                        class="absolute -top-1 -right-1 bg-red-500 rounded-full text-xs font-bold size-4 animate-bounce">3</span>
+                </button>
+
+                <button class="size-9 rounded-full bg-orange-500 text-white ring-2 ring-orange-200">
+                    SH
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="bg-linear-to-br from-orange-500 via-orange-400 to-yellow-400 py-16 md:py-20">
+
+            <div class="flex flex-row justify-between items-center gap-10 px-6 mx-auto max-w-7xl">
+
+                <div class="flex-1 text-white">
+
+                    <p class="bg-white/20 text-xs font-bold px-3 py-1.5 rounded-full mb-5 inline-block">
+                        🔥 Топ доставка Києва 2024
+                    </p>
+
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-black leading-tight mb-4">
+                        Смачна їжа <br />
+                        прямо <span class="text-yellow-200">до дверей</span>
+                    </h1>
+
+                    <p class="text-orange-100 text-lg mb-8 max-w-md">
+                        Замовляй з 500+ ресторанів. Доставка за 30 хвилин або безкоштовно.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-3 mb-8">
+
+                        <button
+                            class="bg-white text-orange-500 font-bold px-6 py-3 rounded-full hover:bg-orange-50 transition-colors">
+                            🛍️ Замовити зараз
+                        </button>
+
+                        <button
+                            class="border-2 border-white/50 text-white font-semibold px-6 py-3 rounded-full hover:bg-white/10 transition-colors">
+                            📍 Вибрати адресу
+                        </button>
+
+                    </div>
+
+                    <div class="flex gap-8">
+
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black">500+</span>
+                            <span class="text-orange-200 text-sm">ресторанів</span>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black">30 хв</span>
+                            <span class="text-orange-200 text-sm">середня доставка</span>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <span class="text-2xl font-black">4.9★</span>
+                            <span class="text-orange-200 text-sm">рейтинг</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="relative flex-1 flex items-center justify-center h-80 overflow-hidden">
+
+                    <div class="absolute w-80 h-80 bg-yellow-200/40 rounded-full"></div>
+
+                    <div class="relative text-7xl z-10">
+                        🍔
+                    </div>
+
+                    <div
+                        class="absolute top-6 right-10 bg-white rounded-xl px-3 py-2 shadow-lg flex flex-col items-center">
+                        <span class="text-2xl">🍕</span>
+                        <span class="text-xs font-bold">Піца</span>
+                        <span class="text-xs text-orange-400">25 хв</span>
+                    </div>
+
+                    <div
+                        class="absolute bottom-6 left-10 bg-white rounded-xl px-3 py-2 shadow-lg flex flex-col items-center">
+                        <span class="text-2xl">🍜</span>
+                        <span class="text-xs font-bold">Рамен</span>
+                        <span class="text-xs text-orange-400">35 хв</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="h-4 w-full bg-amber-400"></div>
+
+        <section class="flex items-center  ml-82 gap-2 py-6">
+
+            <div class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-orange-500 text-white">
+                <span class="text-xl">🍔</span>
+                <p class="text-xs">Бургери</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🍕</span>
+                <p class="text-xs text-gray-600">Піца</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🍣</span>
+                <p class="text-xs text-gray-600">Суші</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🍜</span>
+                <p class="text-xs text-gray-600">Азія</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🥗</span>
+                <p class="text-xs text-gray-600">Салати</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🍦</span>
+                <p class="text-xs text-gray-600">Десерти</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">☕</span>
+                <p class="text-xs text-gray-600">Кава</p>
+            </div>
+
+            <div
+                class="flex h-16 w-16 flex-col items-center justify-center gap-1 rounded-xl bg-gray-100 hover:bg-orange-50">
+                <span class="text-xl">🥤</span>
+                <p class="text-xs text-gray-600">Напої</p>
+            </div>
+
+        </section>
+        <section class="bg-gray-50 py-12 md:py-16 px-6">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="flex flex-wrap justify-between items-center gap-3 mb-8">
+
+                    <div>
+                        <h2 class="text-2xl font-black text-gray-900">
+                            🔥 Популярні ресторани
+                        </h2>
+                        <p class="text-sm text-gray-500 mt-1">
+                            Найкращі за рейтингом цього тижня
+                        </p>
+                    </div>
+
+                    <a href="#" class="text-sm font-medium text-orange-500">
+                        Всі ресторани →
+                    </a>
+
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                    <div class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all
+              hover:-translate-y-1 cursor-pointer">
+
+                        <div
+                            class="h-36 bg-linear-to-br from-orange-400 to-red-500 flex items-center justify-center relative">
+                            <span
+                                class="absolute top-3 left-3 bg-orange-500 text-white text-xs font-bold px-2 py-1 rounded-full">Топ</span>
+                            <span class="absolute top-3 right-3 bg-white text-xs font-bold px-2 py-1 rounded-full">25–35
+                                хв</span>
+                            <span class="text-5xl">🍔</span>
+                        </div>
+
+                        <div class="p-4">
+                            <div class="flex justify-between gap-2">
+                                <h3 class="font-bold text-gray-900">Burger Brothers</h3>
+                                <span class="text-orange-500 text-sm font-bold">4.8★</span>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-2">Американська • Фастфуд</p>
+                            <div class="flex justify-between mt-3 text-xs text-gray-400">
+                                <span>Від 150₴</span>
+                                <span>Доставка безкоштовна</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all
+              hover:-translate-y-1 cursor-pointer">
+
+                        <div
+                            class="h-36 bg-linear-to-br from-red-400 to-rose-600 flex items-center justify-center relative">
+                            <span class="absolute top-3 right-3 bg-white text-xs font-bold px-2 py-1 rounded-full">20–30
+                                хв</span>
+                            <span class="text-5xl">🍕</span>
+                        </div>
+
+                        <div class="p-4">
+                            <div class="flex justify-between gap-2">
+                                <h3 class="font-bold text-gray-900">Pizza Roma</h3>
+                                <span class="text-orange-500 text-sm font-bold">4.7★</span>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-2">Піца • Паста • Італійська</p>
+                            <div class="flex justify-between mt-3 text-xs text-gray-400">
+                                <span>Від 200₴</span>
+                                <span>Доставка 49₴</span>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all
+              hover:-translate-y-1 cursor-pointer">
+
+                        <div
+                            class="h-36 bg-linear-to-br from-green-400 to-teal-500 flex items-center justify-center relative">
+                            <span
+                                class="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-full">Нові</span>
+                            <span class="absolute top-3 right-3 bg-white text-xs font-bold px-2 py-1 rounded-full">40–50
+                                хв</span>
+                            <span class="text-5xl">🍣</span>
+                        </div>
+
+                        <div class="p-4">
+                            <div class="flex justify-between gap-2">
+                                <h3 class="font-bold text-gray-900">Tokyo Sushi</h3>
+                                <span class="text-orange-500 text-sm font-bold">4.9★</span>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-2">Японська • Суші • Роли</p>
+                            <div class="flex justify-between mt-3 text-xs text-gray-400">
+                                <span>Від 300₴</span>
+                                <span>Доставка безкоштовна</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-lg transition-all
+              hover:-translate-y-1 cursor-pointer">
+
+                        <div
+                            class="h-36 bg-linear-to-br from-purple-400 to-purple-600 flex items-center justify-center relative">
+                            <span class="absolute top-3 right-3 bg-white text-xs font-bold px-2 py-1 rounded-full">30–45
+                                хв</span>
+                            <span class="text-5xl">🍜</span>
+                        </div>
+
+                        <div class="p-4">
+                            <div class="flex justify-between gap-2">
+                                <h3 class="font-bold text-gray-900">Noodle House</h3>
+                                <span class="text-orange-500 text-sm font-bold">4.6★</span>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-2">Азійська • Рамен • Рис</p>
+                            <div class="flex justify-between mt-3 text-xs text-gray-400">
+                                <span>Від 180₴</span>
+                                <span>Доставка 39₴</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section class="py-10 md:py-12 px-6">
+
+            <div class="max-w-6xl mx-auto rounded-3xl bg-linear-to-r from-orange-500 to-yellow-400 p-8 md:p-11">
+
+                <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+
+                    <div class="text-white">
+
+                        <span class="inline-block bg-white/25 text-xs font-bold px-3 py-1.5 rounded-full mb-4">
+                            ⏰ Тільки сьогодні!
+                        </span>
+
+                        <h2 class="text-3xl md:text-4xl font-black leading-tight">
+                            Знижка 20% <br>
+                            на перше замовлення
+                        </h2>
+
+                        <p class="text-white mt-3">
+                            Використай промокод і заощаджуй на улюбленій страві
+                        </p>
+
+                    </div>
+
+                    <div class="flex flex-col items-center gap-4">
+
+                        <div class="bg-white rounded-2xl px-8 py-4 text-center">
+                            <p class="text-xs text-gray-400">Промокод</p>
+                            <p class="text-2xl font-black tracking-widest text-orange-500">
+                                FOOD20
+                            </p>
+                        </div>
+
+                        <button class="bg-gray-900 text-white font-bold px-8 py-3 rounded-full hover:bg-gray-800">
+                            Активувати
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-gray-50 py-12 md:py-14 px-6">
+
+            <div class="max-w-6xl mx-auto">
+
+                <h2 class="text-2xl font-black text-gray-900 mb-8">
+                    ⭐ Популярні страви
+                </h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-md transition-shadow flex gap-4 p-4">
+
+                        <div class="w-24 h-24 shrink-0 rounded-xl bg-orange-100 flex items-center justify-center">
+                            <span class="text-4xl">🍔</span>
+                        </div>
+
+                        <div class="flex-1 min-w-0">
+                            <h3 class="font-bold text-gray-900">Класичний бургер</h3>
+                            <p class="text-xs text-gray-500 mt-1">Burger Brothers • 4.8★</p>
+                            <p class="font-black text-orange-500 mt-3">189 ₴</p>
+                            <button
+                                class="bg-orange-500 text-white text-xs font-bold px-3 py-2 rounded-lg mt-2 hover:bg-orange-600">
+                                + Додати
+                            </button>
+                        </div>
+
+                    </div>
+
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-md transition-shadow flex gap-4 p-4">
+
+                        <div class="w-24 h-24 shrink-0 rounded-xl bg-rose-100 flex items-center justify-center">
+                            <span class="text-4xl">🍕</span>
+                        </div>
+
+                        <div class="flex-1 min-w-0">
+                            <h3 class="font-bold text-gray-900">Маргарита 32см</h3>
+                            <p class="text-xs text-gray-500 mt-1">Pizza Roma • 4.7★</p>
+                            <p class="font-black text-orange-500 mt-3">245 ₴</p>
+                            <button
+                                class="bg-orange-500 text-white text-xs font-bold px-3 py-2 rounded-lg mt-2 hover:bg-orange-600">
+                                + Додати
+                            </button>
+                        </div>
+
+                    </div>
+                    <div
+                        class="bg-white rounded-2xl overflow-hidden border border-gray-100 hover:shadow-md transition-shadow flex gap-4 p-4">
+
+                        <div class="w-24 h-24 shrink-0 rounded-xl bg-green-100 flex items-center justify-center">
+                            <span class="text-4xl">🥗</span>
+                        </div>
+
+                        <div class="flex-1 min-w-0">
+                            <h3 class="font-bold text-gray-900">Цезар з куркою</h3>
+                            <p class="text-xs text-gray-500 mt-1">Green Bowl • 4.6★</p>
+                            <p class="font-black text-orange-500 mt-3">175 ₴</p>
+                            <button
+                                class="bg-orange-500 text-white text-xs font-bold px-3 py-2 rounded-lg mt-2 hover:bg-orange-600">
+                                + Додати
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-10 px-6">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-8">
+
+                <div>
+                    <a href="#" class="text-xl font-black text-orange-500">
+                        🍔 FoodDash
+                    </a>
+
+                    <p class="text-sm text-gray-200 mt-4 leading-relaxed max-w-sm">
+                        Найшвидша доставка їжі у Києві. Замовляйте з 500+ ресторанів.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-gray-400 mb-4">
+                        КОМПАНІЯ
+                    </h3>
+
+                    <ul class="flex flex-col gap-3 text-sm text-gray-200">
+                        <li><a href="#" class="hover:text-orange-500">Про нас</a></li>
+                        <li><a href="#" class="hover:text-orange-500">Кар'єра</a></li>
+                        <li><a href="#" class="hover:text-orange-500">Партнерство</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xs font-bold text-gray-400 mb-4">
+                        КОНТАКТИ
+                    </h3>
+
+                    <ul class="flex flex-col gap-3 text-sm text-gray-200">
+                        <li><a href="mailto:hello@fooddash.ua">📧 hello@fooddash.ua</a></li>
+                        <li><a href="tel:0800123456">📱 0800 123 456</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="border-t border-gray-700 pt-6 text-center">
+                <p class="text-sm text-gray-200">
+                    © 2025 FoodDash. Всі права захищені.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
